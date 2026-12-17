@@ -44,6 +44,7 @@ You can find presentation files and video clips.
 
 - [11th Open Conference (v0.11.0-earlgrey)](https://github.com/cloud-barista/docs/tree/master/openseminar/v0.11.0-earlgrey "docs/openseminar/v0.11.0-earlgrey")
 
+- [12th Open Conference (v0.14.0-jasmine)](https://github.com/cloud-barista/docs/tree/master/openseminar/v0.14.0-jasmine "docs/openseminar/v0.14.0-jasmine")
 
 <br>
 
